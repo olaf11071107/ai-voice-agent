@@ -426,15 +426,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 🆘 Support
-
-For support and questions:
-- Create an issue in the GitHub repository
-- Check existing documentation and FAQs
-- Review the troubleshooting section below
-
----
-
 ## 🔧 Troubleshooting
 
 ### Common Issues
